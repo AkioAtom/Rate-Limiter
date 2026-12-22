@@ -1,6 +1,7 @@
 import Application from "./app";
 import { env } from "./config/env";
 import { logger } from "./lib/logger";
+import { createRedisConnection } from "./lib/redis";
 
 const app = Application();
 
@@ -8,6 +9,9 @@ const port = env.port;
 
 async function startServer() {
 	try {
+	
+		await createRedisConnection();
+
 		app.listen(port, () => {
 			logger.info(`Server is running on http://localhost:${port}.`);
 			console.log(`Server started...`);
