@@ -7,9 +7,15 @@
     "typecheck": "bun check"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "^1.5.0"
   },
   "peerDependencies": {
     "typescript": "^7"
+  },
+  "dependencies": {
+    "@elysia/cors": "^1.4.3",
+    "elysia": "^1.4.34",
+    "pino": "^10.4.0",
+    "pino-pretty": "^13.2.0"
   }
 }
