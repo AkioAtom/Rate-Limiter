@@ -12,7 +12,7 @@ const env = {
 	port: Bun.env.PORT ?? "3000",
 	logLevel: checkEnvVar("LOG_LEVEL"),
 	redisUrl: checkEnvVar("REDIS_URL"),
-	dbUrl: checkEnvVar("DB_URL"),
+	dbUrl: checkEnvVar("DATABASE_URL"),
 };
 
 export { env };
