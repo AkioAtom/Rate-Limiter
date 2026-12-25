@@ -9,7 +9,6 @@ const port = env.port;
 
 async function startServer() {
 	try {
-	
 		await createRedisConnection();
 
 		app.listen(port, () => {
@@ -17,10 +16,9 @@ async function startServer() {
 			console.log(`Server started...`);
 		});
 	} catch (err) {
-        console.error(`Failed to start server : ${err}`);
-        process.exit(1);
+		console.error(`Failed to start server : ${err}`);
+		process.exit(1);
 	}
 }
-
 
 startServer();
